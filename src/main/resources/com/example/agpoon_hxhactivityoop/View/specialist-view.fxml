@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="641.0" prefWidth="891.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agpoon_hxhactivityoop.Controller.SpecialistController">
+   <children>
+      <ImageView fitHeight="642.0" fitWidth="893.0" opacity="0.12" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/specialist_bg.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="48.0" layoutY="74.0" strokeType="OUTSIDE" strokeWidth="0.0" text="SPECIALIST Type">
+         <font>
+            <Font name="Rockwell" size="36.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="295.0" fitWidth="292.0" layoutX="80.0" layoutY="114.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/chrollolucifer.png" />
+         </image>
+      </ImageView>
+      <TextArea editable="false" layoutX="437.0" layoutY="114.0" prefHeight="293.0" prefWidth="380.0" text="Specialists are the most unique of all Nen users, as their abilities do not fit into the other five categories. Their powers are often highly unusual and versatile, making Specialists unpredictable in battle. Because of this, they are considered the rarest and hardest type to counter, since no two Specialists are exactly alike." wrapText="true">
+         <font>
+            <Font name="Rockwell" size="16.0" />
+         </font></TextArea>
+      <TextArea editable="false" layoutX="78.0" layoutY="444.0" prefHeight="81.0" prefWidth="742.0" text="A prime example is Chrollo Lucilfer, the leader of the Phantom Troupe. His ability, Skill Hunter, allows him to steal and use the Nen abilities of others — a rare and dangerous power that highlights the limitless potential of Specialists." wrapText="true">
+         <font>
+            <Font name="Rockwell" size="16.0" />
+         </font></TextArea>
+      <Hyperlink layoutX="339.0" layoutY="576.0" onAction="#goToHome" text="Home">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="408.0" layoutY="576.0" onAction="#goToEnhancers" text="Enhancer">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="501.0" layoutY="576.0" onAction="#goToEmitters" text="Emitter">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="574.0" layoutY="576.0" onAction="#goToManipulators" text="Manipulator">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="680.0" layoutY="576.0" onAction="#goToConjurers" text="Conjurer">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="760.0" layoutY="576.0" onAction="#goToTransmuters" text="Transmuter">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+   </children>
+</AnchorPane>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<ScrollPane fitToHeight="false" fitToWidth="true" pannable="true" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agpoon_hxhactivityoop.Controller.HomeController">
+    <content>
+
+        <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1044.0" prefWidth="925.0">
+           <children>
+              <ImageView fitHeight="1078.0" fitWidth="928.0" opacity="0.14" pickOnBounds="true" preserveRatio="true">
+                 <image>
+                    <Image url="@../images/home_bg.png" />
+                 </image>
+              </ImageView>
+              <ImageView fitHeight="315.0" fitWidth="405.0" layoutX="100.0" layoutY="127.0" pickOnBounds="true" preserveRatio="true">
+                 <image>
+                    <Image url="@../images/Nen_Diagram.png" />
+                 </image>
+              </ImageView>
+              <Text layoutX="97.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="HUNTER X HUNTER" textAlignment="CENTER" wrappingWidth="710.8625793457031">
+                 <font>
+                    <Font name="Rockwell" size="36.0" />
+                 </font>
+              </Text>
+              <TextArea editable="false" layoutX="539.0" layoutY="129.0" prefHeight="228.0" prefWidth="286.0" text="One of the defining aspects of Hunter x Hunter is its unique power system, which sets it apart from many other series. At the center of this system is Nen, a mysterious yet versatile concept that shapes much of the story and its characters." wrapText="true">
+                 <font>
+                    <Font name="Rockwell" size="15.0" />
+                 </font>
+              </TextArea>
+              <Text layoutX="100.0" layoutY="440.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NEN Types" textAlignment="CENTER" wrappingWidth="721.5674438476562">
+                 <font>
+                    <Font name="Rockwell" size="28.0" />
+                 </font>
+              </Text>
+              <Button contentDisplay="TOP" layoutX="105.0" layoutY="478.0" mnemonicParsing="false" onAction="#goToEnhancers" prefHeight="213.0" prefWidth="186.0" style="-fx-background-color: #F8C8C8;" text="ENHANCERS">
+                 <graphic>
+                      <ImageView fitHeight="198.0" fitWidth="196.0" preserveRatio="true">
+                          <image>
+                              <Image url="@../images/palmsiberia1.png" />
+                          </image>
+                      </ImageView>
+                 </graphic>
+                 <font>
+                    <Font name="Rockwell" size="13.0" />
+                 </font>
+              </Button>
+              <Button contentDisplay="TOP" layoutX="359.0" layoutY="477.0" mnemonicParsing="false" onAction="#goToEmitters" style="-fx-background-color: #FDD8B3;" text="EMITTERS">
+                 <graphic>
+                    <ImageView fitHeight="198.0" fitWidth="196.0" preserveRatio="true">
+                       <image>
+                          <Image url="@../images/knov.png" />
+                       </image>
+                    </ImageView>
+                 </graphic>
+                 <font>
+                    <Font name="Rockwell" size="13.0" />
+                 </font>
+              </Button>
+              <Button contentDisplay="TOP" layoutX="611.0" layoutY="477.0" mnemonicParsing="false" onAction="#goToManipulators" prefHeight="203.0" prefWidth="177.0" style="-fx-background-color: #CFF8D1;" text="MANIPULATORS">
+                 <graphic>
+                    <ImageView fitHeight="198.0" fitWidth="196.0" preserveRatio="true">
+                       <image>
+                          <Image url="@../images/shalnark.png" />
+                       </image>
+                    </ImageView>
+                 </graphic>
+                 <font>
+                    <Font name="Rockwell" size="13.0" />
+                 </font>
+              </Button>
+              <Button contentDisplay="TOP" layoutX="106.0" layoutY="730.0" mnemonicParsing="false" onAction="#goToSpecialists" prefHeight="203.0" prefWidth="177.0" style="-fx-background-color: #E6D6FF;" text="SPECIALISTS">
+                 <graphic>
+                    <ImageView fitHeight="198.0" fitWidth="196.0" preserveRatio="true">
+                       <image>
+                          <Image url="@../images/neferpitou.png" />
+                       </image>
+                    </ImageView>
+                 </graphic>
+                 <font>
+                    <Font name="Rockwell" size="13.0" />
+                 </font>
+              </Button>
+              <Button contentDisplay="TOP" layoutX="359.0" layoutY="729.0" mnemonicParsing="false" onAction="#goToConjurers" prefHeight="203.0" prefWidth="177.0" style="-fx-background-color: #D4E8FF;" text="CONJURERS">
+                 <graphic>
+                    <ImageView fitHeight="197.0" fitWidth="197.0" preserveRatio="true">
+                       <image>
+                          <Image url="@../images/conjurers.png" />
+                       </image>
+                    </ImageView>
+                 </graphic>
+                 <font>
+                    <Font name="Rockwell" size="13.0" />
+                 </font>
+              </Button>
+              <Button contentDisplay="TOP" layoutX="612.0" layoutY="730.0" mnemonicParsing="false" onAction="#goToTransmuters" prefHeight="203.0" prefWidth="177.0" style="-fx-background-color: #E4D4F7;" text="TRANSMUTERS">
+                 <graphic>
+                    <ImageView fitHeight="197.0" fitWidth="197.0" preserveRatio="true">
+                       <image>
+                          <Image url="@../images/Machi_Komacine.png" />
+                       </image>
+                    </ImageView>
+                 </graphic>
+                 <font>
+                    <Font name="Rockwell" size="13.0" />
+                 </font>
+              </Button>
+            <Text layoutX="110.0" layoutY="1013.0" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-style: italic;" text="Created by: Leo Angelo Larre Agpoon | 3044 BCS213L-OCa Object-Oriented Programming" textAlignment="CENTER" wrappingWidth="716.3598937988281">
+               <font>
+                  <Font name="Rockwell Italic" size="10" />
+               </font>
+            </Text>
+           </children>
+        </AnchorPane>
+
+    </content>
+</ScrollPane>

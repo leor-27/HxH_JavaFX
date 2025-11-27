@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="641.0" prefWidth="891.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agpoon_hxhactivityoop.Controller.ManipulatorController">
+   <children>
+      <ImageView fitHeight="643.0" fitWidth="891.0" opacity="0.26" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/manipulator_bg.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="48.0" layoutY="74.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MANIPULATOR Type">
+         <font>
+            <Font name="Rockwell" size="36.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="293.0" fitWidth="313.0" layoutX="80.0" layoutY="114.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/illumizoldyck.png" />
+         </image>
+      </ImageView>
+      <TextArea editable="false" layoutX="437.0" layoutY="114.0" prefHeight="293.0" prefWidth="380.0" text="Manipulators are Nen users who specialize in controlling objects — or even living things — with their aura. Their abilities often revolve around direct influence, allowing them to dictate the behavior of weapons, tools, or people depending on their creativity and intent. Because of this, Manipulators are often precise and calculating, excelling in strategic situations." wrapText="true">
+         <font>
+            <Font name="Rockwell" size="16.0" />
+         </font></TextArea>
+      <TextArea editable="false" layoutX="78.0" layoutY="444.0" prefHeight="81.0" prefWidth="742.0" text="A prime example is Illumi Zoldyck, who uses his Nen-infused needles to manipulate the actions and even the appearance of others. His cold and calculating nature reflects the control-oriented traits of a Manipulator perfectly." wrapText="true">
+         <font>
+            <Font name="Rockwell" size="16.0" />
+         </font></TextArea>
+      <Hyperlink layoutX="358.0" layoutY="576.0" onAction="#goToHome" text="Home">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="425.0" layoutY="576.0" onAction="#goToEnhancers" text="Enhancer">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="519.0" layoutY="576.0" onAction="#goToEmitters" text="Emitter">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="592.0" layoutY="576.0" onAction="#goToSpecialists" text="Specialist">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="680.0" layoutY="576.0" onAction="#goToConjurers" text="Conjurer">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="759.0" layoutY="576.0" onAction="#goToTransmuters" text="Transmuter">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+   </children>
+</AnchorPane>

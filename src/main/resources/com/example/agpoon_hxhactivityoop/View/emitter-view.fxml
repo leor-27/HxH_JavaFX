@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="641.0" prefWidth="891.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agpoon_hxhactivityoop.Controller.EmitterController">
+   <children>
+      <ImageView fitHeight="644.0" fitWidth="891.0" opacity="0.26" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/emitter_bg.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="48.0" layoutY="74.0" strokeType="OUTSIDE" strokeWidth="0.0" text="EMITTER Type">
+         <font>
+            <Font name="Rockwell" size="36.0" />
+         </font>
+      </Text>
+      <ImageView fitHeight="290.0" fitWidth="333.0" layoutX="79.0" layoutY="114.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/leorioparadinight.png" />
+         </image>
+      </ImageView>
+      <TextArea editable="false" layoutX="437.0" layoutY="114.0" prefHeight="293.0" prefWidth="380.0" text="Emitters are Nen users who excel at projecting their aura away from their bodies. This makes them highly effective at delivering powerful, ranged attacks, often with explosive force or precise energy projection. While they may not have the raw durability of Enhancers, their ability to launch aura outward gives them a versatile edge in combat." wrapText="true">
+         <font>
+            <Font name="Rockwell" size="16.0" />
+         </font></TextArea>
+      <TextArea editable="false" layoutX="78.0" layoutY="444.0" prefHeight="81.0" prefWidth="742.0" text="A well-known example is Leorio Paradinight, whose Emitter ability allows him to channel his aura into long-range strikes — a skill that reflects both his determination and his fiery personality." wrapText="true">
+         <font>
+            <Font name="Rockwell" size="16.0" />
+         </font></TextArea>
+      <Hyperlink layoutX="341.0" layoutY="576.0" onAction="#goToHome" text="Home">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="406.0" layoutY="576.0" onAction="#goToEnhancers" text="Enhancer">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="493.0" layoutY="576.0" onAction="#goToManipulators" text="Manipulator">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="598.0" layoutY="576.0" onAction="#goToSpecialists" text="Specialist">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="684.0" layoutY="576.0" onAction="#goToConjurers" text="Conjurer">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+      <Hyperlink layoutX="762.0" layoutY="576.0" onAction="#goToTransmuters" text="Transmuter">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font>
+      </Hyperlink>
+   </children>
+</AnchorPane>
